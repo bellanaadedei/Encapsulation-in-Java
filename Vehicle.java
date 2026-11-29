@@ -8,15 +8,15 @@ public class Vehicle {
     private boolean serviceCompleted;
 
 
+public Vehicle(String vehicleId, String registrationNumber, String ownerName,String vehicleType){
 
-    Vehicle (){
-        vehicleId="22046644";
-        registrationNumber="000128";
-        ownerName="Isabella";
-        vehicleType="truck";
-        serviceCost = 0.0;
-        serviceCompleted = true;
-    }
+    this.vehicleId = vehicleId;
+            this.registrationNumber = registrationNumber;
+            this.ownerName = ownerName;
+            this.vehicleType = vehicleType;
+            this.serviceCost = 0.0;
+            this.serviceCompleted = true;
+       }
 
     public String getVehicleId(){
 
@@ -53,7 +53,8 @@ public class Vehicle {
     }
 
     public void setVehicleType(String vehicleType) {
-        this.vehicleType = vehicleType;
+
+    this.vehicleType = vehicleType;
     }
 
 
@@ -77,11 +78,11 @@ public class Vehicle {
 
     @Override
     public String toString() {
-        return "vehicleID:" + vehicleId +
-                "/nRegisteration Number " + registrationNumber +
-                "/nOwner Name " + ownerName +
-                "/nService cost " + serviceCost +
-                "/nService Completed " + serviceCompleted;
+        return "\n"+"vehicleID:" + vehicleId +
+                "\nRegisteration Number " + registrationNumber +
+                "\nOwner Name " + ownerName +
+                "\nService cost " + serviceCost +
+                "\nService Completed " + serviceCompleted+"\n";
 
     }
 }
