@@ -1,3 +1,8 @@
+/*
+NAME: ISABELLA NAA DEDEI GODSON-AMAMOO
+ID: 22488850
+LAB ONE
+ */
 
 public class Vehicle {
     private String vehicleId;
