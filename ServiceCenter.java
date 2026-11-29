@@ -1,3 +1,9 @@
+/*
+NAME: ISABELLA NAA DEDEI GODSON-AMAMOO
+ID: 22488850
+LAB ONE
+ */
+
 import java.util.ArrayList;
 public class ServiceCenter {
     private ArrayList<Vehicle> vehicles;
