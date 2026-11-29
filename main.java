@@ -1,3 +1,8 @@
+/*
+NAME: ISABELLA NAA DEDEI GODSON-AMAMOO
+ID: 22488850
+LAB ONE
+ */
 public class Main {
     public static void main(String[] args) {
 
